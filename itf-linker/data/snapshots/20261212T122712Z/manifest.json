@@ -1,0 +1,37 @@
+{
+  "snapshot_id": "20261212T122712Z",
+  "created_utc": "2026-12-12T12:30:24+00:00",
+  "provenance": {
+    "url": "https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz",
+    "path": "C:\\Users\\matth\\projects\\astronomy\\itf-linker\\data\\raw\\itf.txt.gz",
+    "size_bytes": 129430830,
+    "last_modified": "Sat, 12 Dec 2026 12:27:12 GMT",
+    "etag": "\"7b6f52e-6626eed966bd6\"",
+    "content_length": "129430830",
+    "fetched_at_utc": "2026-12-12T12:30:09+00:00"
+  },
+  "observations": 8911897,
+  "distinct_obs_keys": 8910962,
+  "duplicate_observations": 935,
+  "designations": 2496550,
+  "tracklets": 2521410,
+  "designations_3plus_nights": 1999,
+  "parent_snapshot": "20261211T122701Z",
+  "immediate_predecessor": "20261211T122701Z",
+  "is_baseline": false,
+  "delta": {
+    "appeared": 1385,
+    "disappeared": 7808
+  },
+  "delta_status": {
+    "computed": true,
+    "against": "20261211T122701Z",
+    "skipped_pruned_ancestors": []
+  },
+  "bytes": {
+    "observations.parquet": 170976268,
+    "designations.parquet": 8677742,
+    "delta.parquet": 161315,
+    "itf.txt.gz": 129430830
+  }
+}
